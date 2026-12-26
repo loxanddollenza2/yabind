@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://bucolic-strudel-97aee4.netlify.app/sitemap.xml
